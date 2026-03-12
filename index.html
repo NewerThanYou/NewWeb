@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E</title>
+</head> 
+<style>
+    body
+    {
+        background-color: black;
+    }
+</style>
+<body>
+
+    <p id="myNumber" style="font-size: 100px; color: darkgreen;">0</p>
+    
+
+    
+    </button><button style="box-sizing: border-box; height: 111px; width: 111px; position: fixed; right: 400px;" onclick="FuncDo()" id="Button">E</button>
+    <script>
+        let MyNumber = 0;
+
+        function Add()
+        {
+
+        }
+
+        function FuncDo()
+        {
+            MyNumber += 1;
+            document.getElementById("myNumber").textContent = MyNumber;        // Adds 1 to the number and updates the text
+            document.getElementById("Button").style.height = Math.floor(Math.random() * 200) + "px";        // Changes size
+
+            let audio = new Audio("SFX.wav");
+            audio.play();
+        }
+    </script>
+
+    
+</body>
+</html>
